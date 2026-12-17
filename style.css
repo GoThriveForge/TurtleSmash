@@ -12,3 +12,12 @@ nav a { margin-right: 16px; }
 .date, .studio { color: var(--dim); }
 .studio { margin-top: 14px; font-size: 15px; }
 .app-icon { display: block; margin: 0 0 16px; border-radius: 22px; border: 1px solid var(--edge); }
+.tester { text-align: center; }
+.tester .app-icon { margin: 0 auto 12px; }
+.steps { list-style: none; counter-reset: step; padding: 0; margin: 20px 0; text-align: left; }
+.steps li { counter-increment: step; margin: 0 0 16px; padding: 18px; border: 1px solid var(--edge); border-radius: 6px; }
+.steps h2 { margin: 0 0 4px; }
+.steps h2::before { content: counter(step) ". "; }
+.button { display: block; margin-top: 12px; padding: 16px; border-radius: 6px; background: var(--edge); color: var(--cream); font-size: 19px; font-weight: 700; text-align: center; text-decoration: none; }
+.button.big { padding: 24px 12px; font-size: 22px; line-height: 1.25; background: var(--gold); color: var(--mire); box-shadow: 0 4px 0 #7d5f1f; }
+.small { font-size: 15px; text-align: left; }
